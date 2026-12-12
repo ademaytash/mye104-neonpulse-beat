@@ -1,11 +1,12 @@
-# Sample Snack app
+# NeonPulse Beat (MYE104 Ödev 1)
 
-Open the `App.js` file to start writing some code. You can preview the changes directly on your phone or tablet by scanning the **QR code** or use the iOS or Android emulators. When you're done, click **Save** and share the link!
+Yapay zekâ destekli modern yazılım geliştirme dersi kapsamında geliştirilmiş, **Expo Go** ve **Supabase** tabanlı ritim oyunudur.
 
-When you're ready to see everything that Expo provides (or if you want to use your own editor) you can **Download** your project and use it with [expo cli](https://docs.expo.dev/get-started/installation/#expo-cli)).
+## Özellikler
+- **Tek Dosya Mimarisi:** Tüm oyun motoru, HTML5 Canvas arayüzü ve Web Audio API ses sentezleyicisi tek bir `App.js` dosyası içinde `react-native-webview` ile çalışır.
+- **Ritim ve Oynanış:** 3 farklı zorluk seviyesinde (Neon Breeze, Cyber Sakura, Midnight Rush) BPM senkronizasyonlu tıklama (Hit Circle) ve sürükleme (Slider) mekanikleri sunar.
+- **Supabase Liderlik Tablosu:** Oyun sonu skorları, maksimum kombo ve isabet oranları `osu_skorlar` tablosuna kaydedilir ve en yüksek 10 skor canlı olarak listelenir.
 
-All projects created in Snack are publicly available, so you can easily share the link to this project via link, or embed it on a web page with the `<>` button.
-
-If you're having problems, you can tweet to us [@expo](https://twitter.com/expo) or ask in our [forums](https://forums.expo.dev/c/expo-dev-tools/61) or [Discord](https://chat.expo.dev/).
-
-Snack is Open Source. You can find the code on the [GitHub repo](https://github.com/expo/snack).
+## Çalıştırma ve Snack Linki
+- **Expo Snack Linki:** https://snack.expo.dev/@ademaytash/osu  
+- **Telefonda Test:** Yukarıdaki Snack linkini açıp **My Device** sekmesindeki QR kodu **Expo Go** uygulamasıyla okutarak oynayabilirsiniz.
